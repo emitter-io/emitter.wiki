@@ -63,21 +63,21 @@
     "category": "Demo",
     "label": "Collaborative Paint",
     "slug": "collaborative-paint",
-    "url": "https://raw.githubusercontent.com/emitter-io/web/master/develop/demos/paint.md",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Paint.md",
     "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/paint/index.html"
   },
   {
     "category": "Demo",
     "label": "Serverless Chat",
     "slug": "html5-chat",
-    "url": "https://raw.githubusercontent.com/emitter-io/web/master/develop/demos/chat.md",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Chat.md",
     "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/chat/index-embed.html"
   },
   {
     "category": "Demo",
     "label": "Device Presence",
     "slug": "device-presence",
-    "url": "https://raw.githubusercontent.com/emitter-io/web/master/develop/demos/presence.md",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Presence.md",
     "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/presence/index-embed.html"
   }
 ]
