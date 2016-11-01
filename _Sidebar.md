@@ -3,3 +3,13 @@
 * [[Message Filtering|2.-Message-Filtering]] 
 * [[Storing Messages|3.-Storing-Messages]] 
 * [[Presence|4.-Presence]] 
+
+## SDK by Language
+* [[C#|Emitter-Csharp]] 
+* [[Java|Emitter-Java]] 
+* [[JavaScript|Emitter-Javascript]] 
+* [[TypeScript|Emitter-Typescript]] 
+
+## SDK by Platform
+* [[NodeJS|Emitter-Nodejs]]
+* [[Netduino|Emitter-Netduino]]
