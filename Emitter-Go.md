@@ -6,7 +6,7 @@
 Go/Golang client can be found on [https://github.com/emitter-io/go](https://github.com/emitter-io/go). This library provides a nicer MQTT interface fine-tuned and extended with specific features provided by [Emitter](https://emitter.io). The code uses the [Eclipse Paho MQTT Go Client](https://github.com/eclipse/paho.mqtt.golang) for handling all the network communication and MQTT protocol, and is released under the same license (EPL v1).
 
 
-## Installation
+### Installation
 
 The installation of the library can be done simply by executing `go get` command, as shown below.
 
@@ -14,7 +14,7 @@ The installation of the library can be done simply by executing `go get` command
 go get github.com/emitter-io/go
 ```
 
-## Usage
+### Usage
 
 This library aims to be as simple and straighforward as possible. First thing you'll need to do is to import it. Then, you can use the functions exposed by `Emitter` type - they are simple methods such as `Connect`, `Publish`, `Subscribe`, `Unsubscribe`, `GenerateKey`, `Presence`, etc. See the example below.
 
