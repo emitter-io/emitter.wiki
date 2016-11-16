@@ -18,7 +18,7 @@ go get github.com/emitter-io/go
 
 This library aims to be as simple and straighforward as possible. First thing you'll need to do is to import it. Then, you can use the functions exposed by `Emitter` type - they are simple methods such as `Connect`, `Publish`, `Subscribe`, `Unsubscribe`, `GenerateKey`, `Presence`, etc. See the example below.
 
-```golang
+```go
 func main() {
 	// Create the options with default values
 	o := emitter.NewClientOptions()
