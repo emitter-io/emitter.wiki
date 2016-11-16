@@ -48,6 +48,12 @@
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Emitter-Csharp.md"
   },
   {
+    "category": "Language Binding",
+    "label": "Go",
+    "slug": "golang",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Emitter-Go.md"
+  },
+  {
     "category": "Platform Support",
     "label": "NodeJS",
     "slug": "nodejs",
