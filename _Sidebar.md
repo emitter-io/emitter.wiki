@@ -9,6 +9,7 @@
 * [[Java|Emitter-Java]] 
 * [[JavaScript|Emitter-Javascript]] 
 * [[TypeScript|Emitter-Typescript]] 
+* [[Go|Emitter-Go]] 
 
 ## SDK by Platform
 * [[NodeJS|Emitter-Nodejs]]
