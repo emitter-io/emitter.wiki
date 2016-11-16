@@ -10,7 +10,7 @@ Go/Golang client can be found on [https://github.com/emitter-io/go](https://gith
 
 The installation of the library can be done simply by executing `go get` command, as shown below.
 
-```golang
+```go
 go get github.com/emitter-io/go
 ```
 
