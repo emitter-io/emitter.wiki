@@ -1,5 +1,6 @@
 * Repository: [https://github.com/emitter-io/go](https://github.com/emitter-io/go)
 * Maintainer: [Misakai Ltd.](http://misakai.com)
+* Documentation: [https://godoc.org/github.com/emitter-io/go](https://godoc.org/github.com/emitter-io/go)
 
 ### Description
 
