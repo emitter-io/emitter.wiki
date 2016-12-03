@@ -85,5 +85,12 @@
     "slug": "device-presence",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Presence.md",
     "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/presence/index-embed.html"
+  },
+  {
+    "category": "Demo",
+    "label": "Stock Explorer",
+    "slug": "stock-explorer",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Stock.md",
+    "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/stock/index.html"
   }
 ]
