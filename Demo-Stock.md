@@ -1,3 +1,4 @@
 * Source-Code: https://github.com/Kelindar/stock-explorer
- 
- 
+* Tutorial: https://www.codeproject.com/Articles/1159256/Stock-Explorer-Using-Pub-Sub-for-Request-Response
+
+Stock Explorer demo presents a request/response topology built on top of Emitter publish/subscribe API. The [article published on CodeProject](https://www.codeproject.com/Articles/1159256/Stock-Explorer-Using-Pub-Sub-for-Request-Response) goes in depth on how this demo was built and further elaborates on why one would want to build a request/response topology on top of a publish/subscribe one instead of using more traditional HTTP or related request/response only protocols.
