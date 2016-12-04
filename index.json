@@ -105,6 +105,7 @@
     "category": "Demo",
     "label": "Analytics Dashboard",
     "slug": "analytics-dashboard",
+    "frameHeight": "280px",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Analytics-Dashboard.md",
     "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/analytics-dashboard/index.html"
   }
