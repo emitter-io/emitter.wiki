@@ -93,5 +93,12 @@
     "scrolling": "yes",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Stock.md",
     "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/stock/index.html"
+  },
+  {
+    "category": "Demo",
+    "label": "Twitter Stream",
+    "slug": "twitter-stream",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Twitter-Stream.md",
+    "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/twitter-stream/index.html"
   }
 ]
