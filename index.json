@@ -19,13 +19,13 @@
   },
   {
     "category": "Guide",
-    "label": "Presence",
+    "label": "Device Presence",
     "slug": "presence",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/4.-Presence.md"
   },
     {
     "category": "Guide",
-    "label": "Sandbox",
+    "label": "Free Sandbox",
     "slug": "sandbox",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/5.-Sandbox.md"
   },
