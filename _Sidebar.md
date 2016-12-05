@@ -3,6 +3,7 @@
 * [[Message Filtering|2.-Message-Filtering]] 
 * [[Storing Messages|3.-Storing-Messages]] 
 * [[Presence|4.-Presence]] 
+* [[Sandbox|5.-Sandbox]] 
 
 ## SDK by Language
 * [[C#|Emitter-Csharp]] 
