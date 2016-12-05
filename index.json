@@ -23,6 +23,12 @@
     "slug": "presence",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/4.-Presence.md"
   },
+    {
+    "category": "Guide",
+    "label": "Sandbox",
+    "slug": "sandbox",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/5.-Sandbox.md"
+  },
   {
     "category": "Language Binding",
     "label": "Java",
