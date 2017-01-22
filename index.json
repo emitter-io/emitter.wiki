@@ -1,6 +1,12 @@
 ﻿[
   {
     "category": "Guide",
+    "label": "Publish/Subscribe",
+    "slug": "what-is-emitter",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/0.-What-Is-Emitter.md"
+  },
+  {
+    "category": "Guide",
     "label": "Getting Started",
     "slug": "getting-started",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/1.-Getting-Started.md"
