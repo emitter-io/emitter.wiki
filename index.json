@@ -60,6 +60,18 @@
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Emitter-Go.md"
   },
   {
+    "category": "Language Binding",
+    "label": "C/C++",
+    "slug": "cpp",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Emitter-Cpp.md"
+  },
+  {
+    "category": "Language Binding",
+    "label": "Python",
+    "slug": "python",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Emitter-Python.md"
+  },
+  {
     "category": "Platform Support",
     "label": "NodeJS",
     "slug": "nodejs",
