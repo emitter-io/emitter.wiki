@@ -36,6 +36,12 @@
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/5.-Sandbox.md"
   },
   {
+    "category": "Guide",
+    "label": "FAQ",
+    "slug": "faq",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/999.-FAQ.md"
+  },
+  {
     "category": "Language Binding",
     "label": "Java",
     "slug": "java",
