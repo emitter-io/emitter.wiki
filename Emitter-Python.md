@@ -7,5 +7,4 @@ This library provides a nicer MQTT interface fine-tuned and extended with specif
 ### Installation
 
 This SDK is available as a pip package :
-
 ```pip install emitter-io```
