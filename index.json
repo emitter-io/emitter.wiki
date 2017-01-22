@@ -98,6 +98,13 @@
   },
   {
     "category": "Demo",
+    "label": "Collaborative TODO",
+    "slug": "collaborative-todo",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Todo.md",
+    "frame": "https://s3-eu-west-1.amazonaws.com/emitter.io/demo/todo/index.html"
+  },
+  {
+    "category": "Demo",
     "label": "Serverless Chat",
     "slug": "html5-chat",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/Demo-Chat.md",

@@ -1,4 +1,5 @@
 ## Documentation
+* [[Publish/Subscribe|0.-What-Is-Emitter]] 
 * [[Getting Started|1.-Getting-Started]] 
 * [[Message Filtering|2.-Message-Filtering]] 
 * [[Storing Messages|3.-Storing-Messages]] 
@@ -11,6 +12,8 @@
 * [[JavaScript|Emitter-Javascript]] 
 * [[TypeScript|Emitter-Typescript]] 
 * [[Go|Emitter-Go]] 
+* [[C/C++|Emitter-Cpp]] 
+* [[Python|Emitter-Python]] 
 
 ## SDK by Platform
 * [[NodeJS|Emitter-Nodejs]]
