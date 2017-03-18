@@ -35,6 +35,12 @@
     "slug": "sandbox",
     "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/5.-Sandbox.md"
   },
+    {
+    "category": "Guide",
+    "label": "Creating SDK",
+    "slug": "creating-sdk",
+    "url": "https://raw.githubusercontent.com/wiki/emitter-io/emitter/6.-Creating-SDK.md"
+  },
   {
     "category": "Guide",
     "label": "Questions & Answers",
