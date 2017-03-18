@@ -5,6 +5,7 @@
 * [[Storing Messages|3.-Storing-Messages]] 
 * [[Presence|4.-Presence]] 
 * [[Sandbox|5.-Sandbox]] 
+* [[Creating SDK|6.-Creating-SDK]] 
 * [[FAQ|999.-FAQ]]
 
 ## SDK by Language
